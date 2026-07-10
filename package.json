@@ -1,0 +1,13 @@
+{
+  "name": "cc-arcade",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Minigames in a side pane while Claude Code works",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node test/selftest.mjs",
+    "play": "node bin/arcade.mjs local-test"
+  }
+}

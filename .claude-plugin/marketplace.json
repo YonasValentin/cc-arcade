@@ -1,0 +1,17 @@
+{
+  "name": "cc-arcade",
+  "description": "Minigames in a side pane while Claude Code works — Snake, 2048, and a drop-in folder for your own games.",
+  "owner": {
+    "name": "Yonas Valentin Mougaard Viborg Kristensen",
+    "url": "https://github.com/yonasvalentin"
+  },
+  "plugins": [
+    {
+      "name": "cc-arcade",
+      "source": "./",
+      "description": "Minigames in a side pane while Claude Code works.",
+      "category": "productivity",
+      "license": "MIT"
+    }
+  ]
+}

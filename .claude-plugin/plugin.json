@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "cc-arcade",
+  "displayName": "Claude Code Arcade",
+  "version": "0.1.0",
+  "description": "Opens a minigame in a side pane while Claude works, and closes it when Claude is done. Snake, 2048, and a drop-in folder for your own games.",
+  "author": {
+    "name": "Yonas Valentin Mougaard Viborg Kristensen",
+    "url": "https://github.com/yonasvalentin"
+  },
+  "homepage": "https://github.com/yonasvalentin/cc-arcade",
+  "repository": "https://github.com/yonasvalentin/cc-arcade",
+  "license": "MIT",
+  "keywords": ["games", "fun", "tmux", "statusline", "hooks"]
+}
